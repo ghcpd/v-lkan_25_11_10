@@ -1,0 +1,138 @@
+{
+  "results": [
+    {
+      "image_id": "images_1.jpg",
+      "detections": {
+        "people": [
+          {
+            "x_min": 88,
+            "y_min": 45,
+            "x_max": 111,
+            "y_max": 103,
+            "confidence": 0.64
+          }
+        ],
+        "banners": [
+          {
+            "x_min": 9,
+            "y_min": 104,
+            "x_max": 187,
+            "y_max": 120,
+            "confidence": 0.98,
+            "text": "MOCK BANNER"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "images_2.png",
+      "detections": {
+        "people": [
+          {
+            "x_min": 144,
+            "y_min": 62,
+            "x_max": 182,
+            "y_max": 143,
+            "confidence": 0.63
+          }
+        ],
+        "banners": [
+          {
+            "x_min": 16,
+            "y_min": 144,
+            "x_max": 304,
+            "y_max": 165,
+            "confidence": 0.78,
+            "text": "MOCK BANNER"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "images_3.jpg",
+      "detections": {
+        "people": [
+          {
+            "x_min": 269,
+            "y_min": 130,
+            "x_max": 340,
+            "y_max": 297,
+            "confidence": 0.64
+          }
+        ],
+        "banners": [
+          {
+            "x_min": 29,
+            "y_min": 298,
+            "x_max": 568,
+            "y_max": 343,
+            "confidence": 0.62,
+            "text": "MOCK BANNER"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "images_4.jpg",
+      "detections": {
+        "people": [
+          {
+            "x_min": 127,
+            "y_min": 66,
+            "x_max": 161,
+            "y_max": 151,
+            "confidence": 0.95
+          }
+        ],
+        "banners": [
+          {
+            "x_min": 14,
+            "y_min": 152,
+            "x_max": 269,
+            "y_max": 174,
+            "confidence": 0.67,
+            "text": "MOCK BANNER"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "images_5.png",
+      "detections": {
+        "people": [
+          {
+            "x_min": 225,
+            "y_min": 175,
+            "x_max": 285,
+            "y_max": 400,
+            "confidence": 0.68
+          }
+        ],
+        "banners": [
+          {
+            "x_min": 25,
+            "y_min": 400,
+            "x_max": 475,
+            "y_max": 460,
+            "confidence": 0.98,
+            "text": "MOCK BANNER"
+          }
+        ]
+      }
+    }
+  ],
+  "stats": {
+    "total_images": 5,
+    "total_people": 5,
+    "total_banners": 5,
+    "avg_people_per_image": 1.0,
+    "avg_banners_per_image": 1.0,
+    "avg_conf_people": 0.7080000000000001,
+    "avg_conf_banners": 0.8059999999999998,
+    "corrupt_images": [],
+    "max_people_in_image": 1,
+    "min_people_in_image": 1,
+    "max_banners_in_image": 1,
+    "min_banners_in_image": 1
+  }
+}
