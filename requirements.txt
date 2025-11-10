@@ -1,0 +1,7 @@
+ultralytics==8.0.171
+torch>=2.0.0
+opencv-python
+numpy
+pillow
+easyocr
+pytest
