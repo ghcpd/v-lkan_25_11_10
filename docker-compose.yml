@@ -1,0 +1,23 @@
+# Docker Compose configuration for running the detection pipeline
+
+version: '3.8'
+
+services:
+  detection-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: detection-pipeline
+    volumes:
+      - ./images:/app/images:ro
+      - ./output:/app/output
+    environment:
+      - DEVICE=cpu
+      - VERBOSE=True
+    command: python run_detection.py
+    restart: "no"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
