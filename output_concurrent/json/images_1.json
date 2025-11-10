@@ -1,0 +1,22 @@
+{
+  "image_id": "images_1.jpg",
+  "detections": {
+    "people": [
+      {
+        "x_min": 59,
+        "y_min": 13,
+        "x_max": 151,
+        "y_max": 129,
+        "confidence": 0.8535956740379333
+      },
+      {
+        "x_min": 150,
+        "y_min": 47,
+        "x_max": 156,
+        "y_max": 62,
+        "confidence": 0.3358243405818939
+      }
+    ],
+    "banners": []
+  }
+}

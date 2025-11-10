@@ -1,0 +1,16 @@
+{
+  "image_id": "images_5.png",
+  "detections": {
+    "people": [],
+    "banners": [
+      {
+        "x_min": 0,
+        "y_min": 114,
+        "x_max": 499,
+        "y_max": 250,
+        "confidence": 0.9864221254991907,
+        "text": "change"
+      }
+    ]
+  }
+}

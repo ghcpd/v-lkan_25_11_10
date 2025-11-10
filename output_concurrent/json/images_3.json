@@ -1,0 +1,53 @@
+{
+  "image_id": "images_3.jpg",
+  "detections": {
+    "people": [
+      {
+        "x_min": 441,
+        "y_min": 186,
+        "x_max": 467,
+        "y_max": 296,
+        "confidence": 0.6968237161636353
+      },
+      {
+        "x_min": 339,
+        "y_min": 197,
+        "x_max": 387,
+        "y_max": 287,
+        "confidence": 0.5813910961151123
+      },
+      {
+        "x_min": 233,
+        "y_min": 224,
+        "x_max": 310,
+        "y_max": 278,
+        "confidence": 0.34695854783058167
+      },
+      {
+        "x_min": 397,
+        "y_min": 194,
+        "x_max": 427,
+        "y_max": 282,
+        "confidence": 0.3197426199913025
+      }
+    ],
+    "banners": [
+      {
+        "x_min": 224,
+        "y_min": 74,
+        "x_max": 417,
+        "y_max": 134,
+        "confidence": 0.9999506467451851,
+        "text": "lifestyle"
+      },
+      {
+        "x_min": 31,
+        "y_min": 297,
+        "x_max": 79,
+        "y_max": 313,
+        "confidence": 0.9995516454447078,
+        "text": "lifestyle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "image_id": "images_4.jpg",
+  "detections": {
+    "people": [
+      {
+        "x_min": 104,
+        "y_min": 89,
+        "x_max": 141,
+        "y_max": 136,
+        "confidence": 0.8195890784263611
+      },
+      {
+        "x_min": 49,
+        "y_min": 91,
+        "x_max": 81,
+        "y_max": 163,
+        "confidence": 0.6986069083213806
+      },
+      {
+        "x_min": 138,
+        "y_min": 91,
+        "x_max": 149,
+        "y_max": 133,
+        "confidence": 0.6832787990570068
+      },
+      {
+        "x_min": 69,
+        "y_min": 96,
+        "x_max": 95,
+        "y_max": 158,
+        "confidence": 0.46655529737472534
+      },
+      {
+        "x_min": 174,
+        "y_min": 77,
+        "x_max": 188,
+        "y_max": 100,
+        "confidence": 0.38571929931640625
+      },
+      {
+        "x_min": 239,
+        "y_min": 80,
+        "x_max": 249,
+        "y_max": 105,
+        "confidence": 0.324006587266922
+      },
+      {
+        "x_min": 173,
+        "y_min": 77,
+        "x_max": 188,
+        "y_max": 129,
+        "confidence": 0.32198700308799744
+      }
+    ],
+    "banners": []
+  }
+}

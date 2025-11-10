@@ -1,0 +1,4 @@
+person_threshold: 0.5
+banner_threshold: 0.4
+images_dir: images
+output_dir: output
